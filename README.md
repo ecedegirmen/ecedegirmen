@@ -4,18 +4,26 @@
 
 I'm a senior at UNC Chapel Hill studying Economics (BS) and Data Science (BA), with a minor in Statistics & Analytics. I'm interested in how people and organizations respond to incentives, uncertainty, and changing conditions—and how economic reasoning, data, and programming can inform decisions in policy, finance, and business.
 
-**[Explore my research portfolio](https://github.com/ecedegirmen/research-portfolio#explore-the-projects)** · [Repository directory](https://github.com/ecedegirmen/research-portfolio/blob/main/docs/repository-directory.md) · [LinkedIn](https://www.linkedin.com/in/ece-degirmen) · [Email](mailto:eced@unc.edu)
+**[Explore my project portfolio](https://github.com/ecedegirmen/project-portfolio)** · [Repository directory](https://github.com/ecedegirmen/project-portfolio/blob/main/docs/repository-directory.md) · [LinkedIn](https://www.linkedin.com/in/ece-degirmen) · [Email](mailto:eced@unc.edu)
 
 ## Research and analysis
 
 | Project | Question and approach | Current stage |
 | --- | --- | --- |
-| [Firm investment in AI capital](https://github.com/ecedegirmen/research-portfolio/tree/main/projects/firm-investment) | Dynamic optimization and numerical simulation in Python; how AI–labor substitutability affects investment | Completed course project; documentation and slides available |
-| [North Carolina Opportunity Scholarship expansion](https://github.com/ecedegirmen/research-portfolio/tree/main/projects/opportunity-scholarship) | Independent research on expanded eligibility, educational access, enrollment, and public spending | Initial policy-selection milestone completed |
-| [Transportation access to education and training](https://github.com/ecedegirmen/research-portfolio/tree/main/projects/transportation-access) | Carolina Impact Fellowship project on whether transit and class schedules permit practical access | Scope and data planning |
-| [Austin Animal Center intake and outcomes](https://github.com/ecedegirmen/research-portfolio/tree/main/projects/austin-animal-center) | Collaborative analysis in R; my role focuses on interpreting evidence and limitations | Coursework in progress |
+| [Firm investment in AI capital](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/firm-investment) | Dynamic optimization and numerical simulation in Python; how AI–labor substitutability affects investment | Completed course project; revised notebook, documentation and slides available |
+| [North Carolina Opportunity Scholarship expansion](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/opportunity-scholarship) | Independent research on expanded eligibility, educational access, enrollment, and public spending | ECON 440 policy synthesis completed; independent empirical research in development |
+| [Transportation access to education and training](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/transportation-access) | Carolina Impact Fellowship project on whether transit and class schedules permit practical access | Completed · [Live dashboard and final report](https://carolina-transportation-access.netlify.app/) |
+| [Austin Animal Center intake and outcomes](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/austin-animal-center) | Collaborative analysis in R; my role focuses on interpreting evidence and limitations | Completed team coursework; project summary |
 
-Project pages document the research question, available materials, my contribution, and next steps.
+## Finance and investment
+
+| Project | Focus | Current stage |
+| --- | --- | --- |
+| [Brookfield Residential Real Estate Development Cup](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/brookfield-development-cup) | Residential development underwriting, market feasibility, sensitivity analysis and investment recommendation | First place overall (Team Wilmington) |
+| [ETF portfolio construction and investment strategy](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/etf-portfolio) | $100K simulated ETF portfolio, macro/sector research and risk analysis | First place in class; reported 5.08% return vs. 4.38% benchmark |
+| [CapitalLens](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/capitallens) | AI-assisted investment-assumption reconciliation concept and proposed validation workflow | Selected finalist for the December 2026 IM4A AI Showcase |
+
+Project pages document the research question or investment problem, available materials, my contribution, and next steps.
 
 ## Technical foundations
 
