@@ -13,7 +13,7 @@ I'm a senior at UNC Chapel Hill studying Economics (BS) and Data Science (BA), w
 | [Firm investment in AI capital](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/firm-investment) | Dynamic optimization and numerical simulation in Python; how AI–labor substitutability affects investment | Completed course project; revised notebook, documentation and slides available |
 | [North Carolina Opportunity Scholarship expansion](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/opportunity-scholarship) | Independent research on expanded eligibility, educational access, enrollment, and public spending | ECON 440 policy synthesis completed; independent empirical research in development |
 | [Transportation access to education and training](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/transportation-access) | Carolina Impact Fellowship project on whether transit and class schedules permit practical access | Completed · [Live dashboard and final report](https://carolina-transportation-access.netlify.app/) |
-| [Austin Animal Center intake and outcomes](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/austin-animal-center) | Collaborative analysis in R; my role focuses on interpreting evidence and limitations | Completed team coursework; project summary |
+| [Austin Animal Center intake and outcomes](https://github.com/ecedegirmen/project-portfolio/tree/main/projects/austin-animal-center) | Research design, data reconciliation and quality audit, exploratory analysis leadership, adoption-prediction modeling in R, and results communication | Completed team coursework; project summary |
 
 ## Finance and investment
 
